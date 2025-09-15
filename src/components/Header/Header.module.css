@@ -1,0 +1,236 @@
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.7;
+    }
+}
+
+@keyframes neon-flicker {
+
+    0%,
+    40% {
+        text-shadow:
+            0 0 5px #00ffcc,
+            0 0 10px #00ffcc,
+            0 0 20px #00ffcc,
+            0 0 40px #00ffcc;
+        opacity: 1;
+    }
+
+    41%,
+    43% {
+        text-shadow:
+            0 0 2px #00ffcc,
+            0 0 5px #00ffcc;
+        opacity: 0.3;
+    }
+
+    44%,
+    46% {
+        text-shadow:
+            0 0 10px #00ffcc,
+            0 0 20px #00ffcc,
+            0 0 40px #00ffcc,
+            0 0 80px #00ffcc;
+        opacity: 1;
+    }
+
+    47%,
+    49% {
+        text-shadow: none;
+        opacity: 0;
+    }
+
+    50%,
+    52% {
+        text-shadow:
+            0 0 2px #00ffcc,
+            0 0 5px #00ffcc;
+        opacity: 0.5;
+    }
+
+    53%,
+    55% {
+        text-shadow:
+            0 0 15px #00ffcc,
+            0 0 30px #00ffcc,
+            0 0 60px #00ffcc;
+        opacity: 1;
+    }
+
+    56%,
+    58% {
+        text-shadow:
+            0 0 5px #00ffcc,
+            0 0 10px #00ffcc;
+        opacity: 0.8;
+    }
+
+    59%,
+    100% {
+        text-shadow:
+            0 0 5px #00ffcc,
+            0 0 10px #00ffcc,
+            0 0 20px #00ffcc,
+            0 0 40px #00ffcc;
+        opacity: 1;
+    }
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    margin-bottom: 20px;
+    padding: 15px;
+}
+
+.form {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.input-controls {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    max-width: 500px;
+    min-width: 300px;
+}
+
+.sort-filter {
+    display: flex;
+    gap: 50px;
+    margin: 0 5px;
+}
+
+.delete-controls {
+    display: flex;
+    gap: 15px;
+}
+
+.input {
+    max-width: 600px;
+    flex: 1;
+    background: rgba(0, 0, 0, 0.8);
+    border-radius: 8px;
+    padding: 12px;
+    color: #00ffcc;
+    font-size: 16px;
+    border: 2px solid #00ffcc;
+}
+
+.input:focus {
+    outline: none;
+    border-color: #00ffcc;
+    box-shadow: 0 0 15px rgba(0, 255, 157, 0.788);
+}
+
+.button {
+    background: transparent;
+    border: 2px solid #00ffcc;
+    color: #00ffcc;
+    padding: 5px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-shadow: 0 0 5px currentColor;
+    font-size: 25px;
+    animation: pulse 2s infinite;
+}
+
+.button:hover {
+    background: #00ffcc;
+    color: black;
+    box-shadow: 0 0 20px #00ffcc;
+}
+
+.clearButton {
+    background: transparent;
+    border: 2px solid #ec1c1c;
+    color: #ec1c1c;
+    padding: 5px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-shadow: 0 0 5px currentColor;
+    animation: pulse 2s infinite;
+}
+
+.clearButton:hover {
+    background: #ec1c1c;
+    color: black;
+    box-shadow: 0 0 20px #ec1c1c;
+}
+
+.select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid #ffbb01;
+    border-radius: 8px;
+    padding: 12px 40px 12px 16px;
+    color: #ffbb01;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ff00ff'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px;
+}
+
+.select:hover {
+    border-color: #fcd15c;
+    box-shadow: 0 0 15px rgba(228, 171, 16, 0.863);
+}
+
+.select:focus {
+    outline: none;
+    border-color: #fcd15c;
+    box-shadow: 0 0 15px rgba(228, 171, 16, 0.863);
+}
+
+.select option {
+    background: #000000;
+    color: #cc9e1f;
+    padding: 12px;
+}
+
+
+.title {
+    color: #00ffcc;
+    text-shadow:
+        0 0 5px #00ffcc,
+        0 0 10px #00ffcc,
+        0 0 20px #00ffcc,
+        0 0 40px #00ffcc;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.title-flicker {
+    animation: neon-flicker 8s infinite;
+}

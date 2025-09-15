@@ -1,0 +1,91 @@
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    to {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+}
+
+
+.completed-btn {
+    margin-left: auto;
+    align-self: flex-end;
+    background: transparent;
+    border: 2px solid #ff00ff;
+    color: #ff00ff;
+    padding: 5px 10px 0 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-shadow: 0 0 5px currentColor;
+    animation: pulse 2s infinite;
+    font-size: 30px;
+}
+
+
+.completed-btn:hover {
+    background: #ff00ff;
+
+    transform: scale(1.1);
+    color: #f0f0f0;
+    box-shadow: 0 4px 4px rgb(219, 3, 183);
+}
+
+.todo {
+    border-radius: 5px;
+    display: flex;
+    cursor: pointer;
+    margin: 5px 3px 0 3px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.5);
+    align-items: center;
+    padding: 10px;
+    animation: slideIn 0.3s ease-out;
+    transition: all 0.2s ease-in-out;
+    color: #ff00ff;
+}
+
+.todo:last-child {
+    border: 0;
+}
+
+.todo:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.checkbox {
+    transform: scale(2);
+    margin: 0 15px;
+    accent-color: #00ffcc;
+}
+
+.completed {
+    color: #15ff00;
+    text-decoration: line-through;
+    text-shadow: 0 0 10px rgba(0, 255, 21, 0.7);
+    border-color: #15ff00;
+}
+
+.completed-btn.completed:hover {
+    background: #15ff00;
+    box-shadow: 0 4px 4px rgb(13, 231, 5);
+}
+
+.deleting {
+    animation: fadeOut 0.3s forwards
+}
